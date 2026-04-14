@@ -1,0 +1,3 @@
+for running purpose go to the main.py and in terminal pase this cammand -> " uvicorn main:app --reload ", after that you got url like this "http://127.0.0.1:8000 " run it into the Browser !
+and if you wanted to get its document then just add " /docs " after localhost link like this ....
+" http://127.0.0.1:8000/docs " to see docs as well !
